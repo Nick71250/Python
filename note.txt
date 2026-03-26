@@ -1,0 +1,3 @@
+Чтобы установить все модули из файла requiremenrs.txt нужно ввести команду
+pip intstall -r requiremenrs.txt
+Перед этим нужно создать виртуальное окружение командой virtualenv venv и войти в него командой venv\Scripts\activate
